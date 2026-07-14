@@ -1,0 +1,12 @@
+[project]
+name = "agentbus"
+version = "0.1.0"
+description = "借鉴CAN总线设计思想的去中心化多Agent协作核心(MVP原型)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+dependencies = []
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
